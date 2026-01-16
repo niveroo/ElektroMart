@@ -5,7 +5,6 @@ import './OrderPage.css'
 const OrderPage = () => {
     return (
         <div className="order-page">
-            <Banner />
             <OrderForm />
         </div>
     );

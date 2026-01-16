@@ -16,7 +16,6 @@ const ProductPage = () => {
 
     return (
         <div className="product-page">
-            <Banner />
             <ProductInfo />
         </div>
     );

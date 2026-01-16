@@ -26,7 +26,6 @@ const HomePage = () => {
 
     return (
         <div className='home-page'>
-            <Banner />
             <CategoriesSection />
             <RecommendedProducts products={products.products} />
         </div>
