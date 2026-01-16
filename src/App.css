@@ -4,7 +4,7 @@
   /* margin: 0 auto; */
   padding: 2rem;
   text-align: center;
-  align-items: center;
+  align-items: stretch;
   box-sizing: border-box;
   min-height: 100vh;
   overflow: auto;
@@ -15,4 +15,12 @@
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: fixed;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-grow: 1;
+  overflow: hidden;
 }

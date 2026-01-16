@@ -9,10 +9,10 @@
     align-items: center;
 }
 
-.banner {
+/* .banner {
     display: flex;
     flex-direction: row;
     flex-shrink: 1;
     width: 100%;
     max-width: 1500px;
-}
+} */

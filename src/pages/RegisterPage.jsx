@@ -5,7 +5,6 @@ import './RegisterPage.css'
 const RegisterPage = () => {
     return (
         <div className="login-page">
-            <Banner />
             <Register />
         </div>
     );

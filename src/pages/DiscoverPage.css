@@ -1,0 +1,24 @@
+.discover-page {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    flex-shrink: 1;
+    /* width: 100%; */
+    /* max-width: 1500px; */
+    gap: 0.5em;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.discover-page .results {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.discover-page .footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}

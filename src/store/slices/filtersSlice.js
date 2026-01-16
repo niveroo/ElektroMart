@@ -1,5 +1,4 @@
 import { createSlice } from "@reduxjs/toolkit";
-import { useLocation } from "react-router-dom";
 
 const searchParams = new URLSearchParams(location.search);
 
