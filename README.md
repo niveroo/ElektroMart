@@ -16,8 +16,8 @@ The objective of this project is to create a website for an electronics shop pow
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/niveroo/[project-name].git
-cd [project-name].
+git clone https://github.com/niveroo/ElektroMart.git
+cd ElektroMart
 ```
 2. Install the required dependencies:
 
@@ -31,6 +31,21 @@ npm install
 ```bash
 npm run dev
 ```
+
+## Docker
+
+### Development (with hot-reload)
+```bash
+docker compose up --build
+docker compose up dev
+```
+App available at http://localhost:5173
+
+### Production (nginx)
+```bash
+docker compose up prod --build
+```
+App available at http://localhost:80
 
 ## Features
 
